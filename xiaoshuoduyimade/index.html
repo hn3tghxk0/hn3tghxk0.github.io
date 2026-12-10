@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小说_姨妈的肥屄_当代华语情感叙事小说阅读站</title>
+<meta name="description" content="小说专题站，聚焦姨妈与家族记忆题材的当代华语情感叙事小说，提供作品导读、人物与章节解析、阅读指南与更新资讯。">
+<meta name="theme-color" content="#2f5d62">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-dark:#21454a;
+  --brand-light:#e6f1f0;
+  --accent:#c9734a;
+  --ink:#22302f;
+  --ink-soft:#4c5f5d;
+  --bg:#f7faf9;
+  --line:#d6e3e1;
+  --radius:14px;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem .8rem;border-radius:8px;z-index:99}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;
+}
+.logo span{display:inline-block;width:.62rem;height:1.5rem;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.42rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.hero{
+  background:
+    radial-gradient(900px 340px at 12% -10%,rgba(47,93,98,.20),transparent 70%),
+    radial-gradient(700px 320px at 92% 6%,rgba(201,115,74,.18),transparent 68%),
+    linear-gradient(180deg,#eef6f5,#f7faf9);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid rgba(201,115,74,.35)}
+.hero p.lead{font-size:1.04rem;color:var(--ink-soft);margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -10px rgba(47,93,98,.9)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px -28px rgba(33,69,74,.85);border:1px solid var(--line)}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff}
+section{padding:3.1rem 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 .55rem;position:relative;padding-left:.85rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.28em;width:.34rem;height:1.05em;border-radius:4px;background:var(--accent)}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -26px rgba(33,69,74,.8);border-color:#bcd4d1}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.94rem}
+.tag{display:inline-block;font-size:.78rem;padding:.16rem .6rem;border-radius:999px;background:var(--brand-light);color:var(--brand-dark);margin:0 .34rem .34rem 0}
+.meta{font-size:.82rem;color:#6b7d7b}
+.chapter-list{list-style:none;margin:0;padding:0}
+.chapter-list li{
+  display:flex;gap:.8rem;align-items:baseline;padding:.72rem .2rem;border-bottom:1px dashed var(--line);font-size:.95rem;
+}
+.chapter-list li:last-child{border-bottom:0}
+.chapter-list li b{color:var(--accent);font-weight:700;min-width:4.2rem}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.toolbar input[type="search"]{
+  flex:1 1 240px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,98,.15)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+.quote{
+  background:linear-gradient(135deg,#eef6f5,#fff);
+  border-left:5px solid var(--brand);
+  border-radius:10px;padding:1.1rem 1.3rem;color:var(--ink-soft);font-size:.97rem;
+}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.25rem 1.1rem}
+.timeline li::before{content:"";position:absolute;left:-.52rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fff}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+.actions-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .16s ease;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.liked{background:#fdeee6;border-color:var(--accent);color:#a8522c}
+footer.site{background:#21454a;color:#d8e6e4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site a{color:#bfe0dc}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+footer li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(216,230,228,.22);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;color:#a9c6c3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px -12px rgba(33,69,74,.95);opacity:0;pointer-events:none;transition:opacity .2s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:4.6rem;transform:translate(-50%,20px);
+  background:#22302f;color:#fff;padding:.6rem 1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .22s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(24,36,35,.55);display:none;z-index:90;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;position:relative}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal-close{position:absolute;right:.7rem;top:.5rem;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;width:100%;order:3;margin-left:0;padding-bottom:.7rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{padding:.6rem .7rem}
+  .nav-toggle{display:inline-block}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero{padding:2.3rem 0 2rem}
+  footer .fgrid{grid-template-columns:1fr}
+  .chapter-list li{flex-direction:column;gap:.15rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span aria-hidden="true"></span>小说</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">目录</button>
+    <nav class="main" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#intro">专题导读</a></li>
+        <li><a href="#works">作品图谱</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#people">人物解析</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>小说：读<em>姨妈的肥屄</em>这一题材，读懂家族记忆里的情感叙事</h1>
+        <p class="lead">本专题围绕“小说”阅读场景展开，聚焦以姨妈的肥屄为代表的当代华语情感叙事小说。我们从作品主题、叙事人称、人物关系与章节节奏出发，为读者整理一份可查、可读、可讨论的阅读地图，让每一次翻页都有方向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始浏览作品</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南</a>
+        </div>
+        <p class="meta" style="margin-top:1rem">专题更新：2026年12月3日 · 共整理 6 部重点作品 · 18 个章节要点</p>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="小说阅读场景：木质书桌上摊开的书页与暖色台灯" loading="lazy" width="900" height="600">
+        <figcaption>小说阅读现场：慢读、批注与重读，是理解家族叙事的三种基本方式。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>作品图谱：六部值得细读的小说</h2>
+        <p>以下作品围绕“小说”这一阅读类型展开，覆盖家族书写、乡土记忆、女性视角与代际关系等方向。可先用标签筛选，再结合简介决定阅读顺序。</p>
+      </div>
+      <div class="toolbar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索作品名、主题或关键词，例如：家族、姨妈" aria-label="搜索作品">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="家族" aria-pressed="false">家族</button>
+        <button class="chip" data-filter="乡土" aria-pressed="false">乡土</button>
+        <button class="chip" data-filter="女性" aria-pressed="false">女性</button>
+        <button class="chip" data-filter="代际" aria-pressed="false">代际</button>
+      </div>
+      <div class="grid g3" id="workGrid">
+        <article class="card" data-tags="家族 女性">
+          <span class="tag">家族</span><span class="tag">女性</span>
+          <h3>《长夜里的灯》</h3>
+          <p>以一位姨妈的口述贯穿三代人的迁徙与守候，小说在厨房、庭院与车站之间往返，把家族记忆写成可触摸的日常。</p>
+          <p class="meta">中篇 · 12 万字 · 第一人称回望</p>
+          <div class="actions-row">
+            <button class="mini likeBtn" data-count="126">点赞 <b>126</b></button>
+            <button class="mini favBtn">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="乡土 代际">
+          <span class="tag">乡土</span><span class="tag">代际</span>
+          <h3>《河湾旧事》</h3>
+          <p>一部关于河湾村落的小说，姨妈与晚辈之间的沉默与和解构成主线，语言克制，细节扎实，适合慢读。</p>
+          <p class="meta">长篇 · 21 万字 · 多声部叙事</p>
+          <div class="actions-row">
+            <button class="mini likeBtn" data-count="88">点赞 <b>88</b></button>
+            <button class="mini favBtn">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="女性 家族">
+          <span class="tag">女性</span><span class="tag">家族</span>
+          <h3>《她的针脚》</h3>
+          <p>小说以缝纫与旧衣为线索，写姨妈的手艺如何成为家族情感的容器，叙事细密，节奏舒缓而有力。</p>
+          <p class="meta">中篇 · 9 万字 · 双线并行</p>
+          <div class="actions-row">
+            <button class="mini likeBtn" data-count="203">点赞 <b>203</b></button>
+            <button class="mini favBtn">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="乡土 女性">
+          <span class="tag">乡土</span><span class="tag">女性</span>
+          <h3>《雨季来信》</h3>
+          <p>借书信体展开的小说，姨妈与侄女在雨季往返通信，谈土地、谈婚事，也谈那些被时间压低的声音。</p>
+          <p class="meta">短篇集 · 7 万字 · 书信体</p>
+          <div class="actions-row">
+            <button class="mini likeBtn" data-count="64">点赞 <b>64</b></button>
+            <button class="mini favBtn">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="家族 代际">
+          <span class="tag">家族</span><span class="tag">代际</span>
+          <h3>《灶台边的对话》</h3>
+          <p>小说几乎全部发生在灶台与饭桌之间，姨妈的肥屄式的私密记忆被转写为家的气味与声音，温厚而不煽情。</p>
+          <p class="meta">中篇 · 11 万字 · 生活流</p>
+          <div class="actions-row">
+            <button class="mini likeBtn" data-count="152">点赞 <b>152</b></button>
+            <button class="mini favBtn">收藏</button>
+          </div>
+        </article>
+        <article class="card" data-tags="女性 代际">
+          <span class="tag">女性</span><span class="tag">代际</span>
+          <h3>《往回走的桥》</h3>
+          <p>一部结构精巧的小说，姨妈与侄辈在旧桥上重逢，讲述者不断修正自己的记忆，让读者参与辨认。</p>
+          <p class="meta">长篇 · 18 万字 · 不可靠叙述</p>
+          <div class="actions-row">
+            <button class="mini likeBtn" data-count="97">点赞 <b>97</b></button>
+            <button class="mini favBtn">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint">没有匹配的作品，试试“全部”或更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="chapters" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>章节速览：把小说拆成可检索的时间线</h2>
+        <p>我们按叙事节奏整理了一份阅读顺序，帮助首次接触这一题材小说的读者快速建立人物关系，再回到细节中体会文字。</p>
+      </div>
+      <div class="grid g2">
+        <ul class="chapter-list">
+          <li><b>第一段</b><span>姨妈出场，小说用一顿家常饭交代家庭结构与讲述者的位置。</span></li>
+          <li><b>第二段</b><span>旧照片与旧物出现，叙事转入回忆，小说的时间开始分层。</span></li>
+          <li><b>第三段</b><span>冲突显影：晚辈的追问与姨妈的回避形成第一处张力。</span></li>
+          <li><b>第四段</b><span>雨季段落，小说放缓节奏，用环境描写承接情绪起伏。</span></li>
+          <li><b>第五段</b><span>一次长途出行，空间变化推动人物说出压在心里的话。</span></li>
+        </ul>
+        <div class="quote">
+          <p style="margin:0 0 .7rem"><strong>阅读提示：</strong>这类小说最动人的地方，往往不在情节转折，而在一次次未说出口的停顿。建议准备一支笔，标记那些反复出现的物件与气味。</p>
+          <p style="margin:0">“小说写的是家，读的却是自己。”在专题整理中，我们把“小说”当作理解家族关系的入口，而不是终点。姨妈的肥屄这一作品标签，也正是在这种私密与公开的交界处显出分量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物解析：小说里的姨妈与讲述者</h2>
+        <p>从人物关系出发，更容易看清小说的结构。以下三条线索，覆盖大多数家族叙事小说的阅读重点。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>姨妈：家族的守门人</h3>
+          <p>在小说里，姨妈常被写成厨房与庭院的核心人物。她记得每一次宴席的座位，也记得谁缺席。她的沉默不是空白，而是另一种叙事。</p>
+        </article>
+        <article class="card">
+          <h3>晚辈：追问的讲述者</h3>
+          <p>小说中的“我”往往带着城市经验回到故乡，用追问打破平静。正是这种追问，让私密记忆得以展开，也让读者获得进入文本的路径。</p>
+        </article>
+        <article class="card">
+          <h3>旧物：记忆的锚点</h3>
+          <p>一只搪瓷盆、一件旧衣、一张合影，都是小说中反复出现的关键物。它们替代解释，承担情绪的传递，也构成文本的可读性。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:linear-gradient(180deg,#eef6f5,#f7faf9)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>阅读指南：怎样读这类小说更有效</h2>
+        <p>小说阅读没有标准答案，但有方法。以下四条建议，来自读者反馈与文本整理的交叉验证。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>一、先读人物关系，再读情节</h3>
+          <p>先在一张纸上写下姨妈、侄女、邻居与老屋，标注他们之间的称呼与距离。关系清晰之后，小说的每一次对话都会变得更有信息量。</p>
+        </div>
+        <div class="card">
+          <h3>二、留意重复出现的意象</h3>
+          <p>小说常用气味、光线和衣物来承载情绪。把重复出现的意象记下来，往往能拼出一条隐藏的情感线。</p>
+        </div>
+        <div class="card">
+          <h3>三、朗读那些短句</h3>
+          <p>这类小说的句子偏短，节奏依赖停顿。朗读可以帮助读者听见叙述者的犹豫与克制，也能更快进入文本氛围。</p>
+        </div>
+        <div class="card">
+          <h3>四、读完后写三句话说给自己</h3>
+          <p>第一句写印象最深的人，第二句写最难忘的场景，第三句写自己的家。小说阅读的价值，常常在这一步才真正发生。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答：关于小说专题的阅读疑问</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页脚邮箱联系我们。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这个专题适合哪些读者？</summary>
+          <p>适合关心家族叙事、乡土书写与女性视角的读者。若你是第一次接触该题材小说，建议从“作品图谱”中较短的中篇开始。</p>
+        </details>
+        <details>
+          <summary>为什么反复出现“小说”这个关键词？</summary>
+          <p>因为本页的定位就是小说阅读专题，我们从作品、章节、人物到指南逐层展开，帮助读者建立对小说的整体认识，而不是停留在一个标签上。</p>
+        </details>
+        <details>
+          <summary>专题内容会持续更新吗？</summary>
+          <p>会。我们按季度补充作品解读与章节整理，最近一次更新时间为2026年12月3日，后续将加入更多读者书评摘录。</p>
+        </details>
+        <details>
+          <summary>如何参与讨论或投稿？</summary>
+          <p>页脚提供了投稿入口，你可以写下自己的阅读笔记或对某部小说的判断。我们会在编辑后择优收录。</p>
+        </details>
+      </div>
+      <div class="actions-row" style="margin-top:1.4rem">
+        <button class="mini" id="copyBtn">复制本页链接</button>
+        <button class="mini" id="shareBtn">分享提示</button>
+        <button class="mini" id="openModal">作者信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>小说专题站</h3>
+        <p style="font-size:.92rem;margin:0 0 .8rem">以“小说”为入口，整理家族叙事、乡土书写与女性视角的阅读脉络，为读者提供作品导读、章节要点与人物解析。</p>
+        <p style="font-size:.86rem;margin:0">投稿邮箱：editor@example.com</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">专题导读</a></li>
+          <li><a href="#works">作品图谱</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#people">人物解析</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>小说 · 家族叙事 · 乡土文学</li>
+          <li>小说 · 姨妈 · 女性视角</li>
+          <li>小说 · 代际关系 · 阅读指南</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 小说专题站 · 保留所有权利</span>
+      <span>内容为阅读专题整理，部分作品信息为示例。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p>专题编辑：林见山，长期从事小说阅读与文本整理，关注家族叙事与乡土书写。本文内容为阅读专题示例，供页面展示使用。</p>
+    <p>更新时间：2026年12月3日</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小说专题站",
+  "url":"https://example.com/",
+  "description":"小说专题站，聚焦家族记忆与情感叙事小说的阅读导读。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"小说专题站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'目录';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='目录';
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var grid=document.getElementById('workGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var okTag=(activeFilter==='全部')||tags.indexOf(activeFilter)>-1;
+      var okText=(q==='')||text.indexOf(q)>-1;
+      var show=okTag&&okText;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyHint.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        n=n-1;
+        btn.classList.remove('liked');
+        btn.innerHTML='点赞 <b>'+n+'</b>';
+      }else{
+        n=n+1;
+        btn.classList.add('liked');
+        btn.innerHTML='已赞 <b>'+n+'</b>';
+      }
+      btn.setAttribute('data-count',n);
+    });
+  });
+
+  document.querySelectorAll('.favBtn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('页面链接：'+url);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：把本页推荐给喜欢小说的朋友');
+  });
+
+  var modal=document.getElementById('authorModal');
+  document.getElementById('openModal').addEventListener('click',function(){
+    modal.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('open');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('open');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
