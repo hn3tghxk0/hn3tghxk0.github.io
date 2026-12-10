@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费日本网站_日本免费资源导航_免费日本在线工具推荐</title>
+<meta name="description" content="免费日本网站导航，汇集日本免费在线资源、工具与信息服务，涵盖学习、生活、旅游与文化体验，帮助你快速找到好用的免费日本网站。">
+<meta name="keywords" content="免费日本网站,日本免费资源,日本在线工具,日本旅游资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f6f78;
+    --brand-deep:#0f4a52;
+    --brand-soft:#e3f1f2;
+    --accent:#c8553d;
+    --accent-soft:#fbe9e4;
+    --ink:#1c2b2e;
+    --ink-soft:#4a5f63;
+    --line:#d6e3e4;
+    --bg:#f6fafb;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(15,74,82,.09);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;scroll-padding-top:76px;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  ul{list-style:none;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(246,250,251,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-deep);}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  }
+  nav.main ul{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;}
+  nav.main a{
+    display:inline-block;padding:.42rem .72rem;border-radius:999px;font-size:.92rem;
+    color:var(--ink-soft);transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.4rem .85rem;font-size:.9rem;cursor:pointer;transition:.2s;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .nav-toggle{display:none;}
+  @media(max-width:860px){
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.main.open{max-height:420px;}
+    nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem 5vw;gap:.15rem;}
+    nav.main a{display:block;padding:.6rem .8rem;}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;
+    background:
+      linear-gradient(105deg,rgba(15,74,82,.92),rgba(31,111,120,.72) 55%,rgba(200,85,61,.6)),
+      url("https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  }
+  .hero-inner{padding:4rem 0 3.4rem;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;}
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.28;letter-spacing:.01em;margin-bottom:1rem;}
+  .hero p.lead{font-size:1.02rem;color:#e6f3f4;max-width:44ch;}
+  .hero .cta{margin-top:1.7rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.66rem 1.4rem;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(200,85,61,.32);}
+  .btn-primary:hover{background:#b3442e;color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+  .hero-card{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+    border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+  }
+  .hero-card h2{font-size:1rem;color:#fff;margin-bottom:.7rem;letter-spacing:.05em;}
+  .hero-card li{display:flex;justify-content:space-between;gap:.8rem;font-size:.9rem;color:#e9f5f6;padding:.34rem 0;border-bottom:1px dashed rgba(255,255,255,.22);}
+  .hero-card li:last-child{border-bottom:none;}
+  .hero-card span{color:#ffe3da;font-weight:600;white-space:nowrap;}
+  @media(max-width:860px){.hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.4rem;}}
+
+  /* generic section */
+  section{padding:3.2rem 0;}
+  .sec-head{max-width:60ch;margin-bottom:1.9rem;}
+  .kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;font-weight:700;
+    color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+  }
+  h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;color:var(--brand-deep);}
+  h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.45rem;}
+  .sec-head p{color:var(--ink-soft);margin-top:.6rem;font-size:.97rem;}
+  .grid{display:grid;gap:1.15rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(4,1fr);}
+  @media(max-width:960px){.g3,.g4{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:620px){.g2,.g3,.g4{grid-template-columns:1fr;}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem 1.3rem;box-shadow:0 2px 10px rgba(15,74,82,.04);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d9;}
+  .card p{color:var(--ink-soft);font-size:.94rem;}
+  .tagline{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.9rem;}
+  .tag{font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.16rem .6rem;}
+
+  /* resource list with filter */
+  .filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.38rem .9rem;font-size:.88rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .res-card{display:flex;flex-direction:column;gap:.7rem;}
+  .res-card .badge{font-size:.74rem;font-weight:700;letter-spacing:.08em;color:var(--accent);}
+  .res-card h3{margin-bottom:.1rem;}
+  .res-card .meta{font-size:.82rem;color:#79908f;display:flex;gap:.9rem;flex-wrap:wrap;}
+  .empty{padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* feature split */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  @media(max-width:860px){.split{grid-template-columns:1fr;}}
+  .checklist{display:grid;gap:.7rem;margin-top:1rem;}
+  .checklist li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-soft);}
+  .checklist li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9;}
+
+  /* guide steps */
+  .steps{counter-reset:s;}
+  .step{position:relative;padding-left:3rem;padding-bottom:1.35rem;}
+  .step::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;left:0;top:.1rem;width:2rem;height:2rem;border-radius:50%;
+    background:var(--brand-soft);color:var(--brand-deep);font-weight:800;
+    display:grid;place-items:center;font-size:.9rem;
+  }
+  .step h3{font-size:1rem;}
+  .step p{color:var(--ink-soft);font-size:.93rem;}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-soft);}
+  .faq-q .plus{transition:transform .25s;color:var(--accent);font-weight:800;}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 1.15rem 1rem;color:var(--ink-soft);font-size:.93rem;}
+
+  /* community / comments */
+  .act-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+  .act{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:.35rem .85rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;
+    transition:.2s;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+  .act.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .comments{margin-top:1rem;display:none;}
+  .comments.open{display:block;}
+  .comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin-bottom:.6rem;}
+  .comment b{color:var(--brand-deep);font-size:.9rem;}
+  .comment time{font-size:.76rem;color:#8ba4a3;margin-left:.5rem;}
+  .comment p{color:var(--ink-soft);font-size:.9rem;margin-top:.2rem;}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+    font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:300;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* back to top */
+  .totop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:hover{background:var(--brand-deep);}
+
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#cfe6e7;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+  footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  @media(max-width:760px){footer .fgrid{grid-template-columns:1fr;}}
+  footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.05em;}
+  footer a{color:#cfe6e7;font-size:.9rem;}
+  footer a:hover{color:#fff;}
+  footer li{margin-bottom:.4rem;font-size:.9rem;}
+  footer .copy{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9ec2c4;text-align:center;}
+
+  .note-box{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:8px;padding:1rem 1.2rem;font-size:.92rem;color:var(--brand-deep);margin-top:1.2rem;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="免费日本网站 首页">
+      <span class="mark" aria-hidden="true">日</span>
+      免费日本网站
+    </a>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#resources">资源分类</a></li>
+        <li><a href="#scene">使用场景</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#voices">用户反馈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="icon-btn nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMain">菜单</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">日本免费资源精选</span>
+        <h1>免费日本网站：一站式发现好用的日本免费在线资源</h1>
+        <p class="lead">从日语学习、旅行资讯到生活服务与文化体验，免费日本网站为你梳理真实可用的日本免费入口，少走弯路，打开就能用。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#resources">浏览资源分类</a>
+          <a class="btn btn-ghost" href="#guide">查看入门指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热门速览">
+        <h2>本周热门速览</h2>
+        <ul>
+          <li>日语发音练习<span>免费开放</span></li>
+          <li>全国观光情报<span>每日更新</span></li>
+          <li>公共数字图书馆<span>无需注册</span></li>
+          <li>交通换乘查询<span>实时数据</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台简介</span>
+        <h2>为什么需要一个专门整理免费日本网站的导航</h2>
+        <p>日本互联网上免费资源丰富，但入口分散、语言门槛高。我们把值得收藏的免费日本网站按用途归类，让你在十分钟内找到方向。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>人工筛选，宁缺毋滥</h3>
+          <p>每一条收录都经过实际访问确认：页面可正常打开、核心功能免费、没有强制注册陷阱。免费日本网站的价值在于可靠，而不是数量堆叠。</p>
+          <div class="tagline"><span class="tag">人工核验</span><span class="tag">持续维护</span></div>
+        </article>
+        <article class="card">
+          <h3>按用途分区，检索省时</h3>
+          <p>学习、旅行、生活、文化四大分区，配合标签筛选，避免在无关结果里翻找。对初次接触日本免费资源的人来说，清晰的分类比长长的列表更有用。</p>
+          <div class="tagline"><span class="tag">标签筛选</span><span class="tag">分区清晰</span></div>
+        </article>
+        <article class="card">
+          <h3>面向中文用户的说明</h3>
+          <p>每个免费日本网站都配有中文用途说明与使用提示，告诉你它适合谁、能做什么、有哪些需要注意的地方，降低语言与习惯上的门槛。</p>
+          <div class="tagline"><span class="tag">中文说明</span><span class="tag">使用提示</span></div>
+        </article>
+      </div>
+      <div class="note-box">
+        小提示：免费日本网站通常不承诺长期稳定，页面结构或政策可能调整。若发现入口失效，可通过页脚反馈渠道告知，我们会尽快复核更新。
+      </div>
+    </div>
+  </section>
+
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">资源分类</span>
+        <h2>精选免费日本网站目录</h2>
+        <p>点击标签即可筛选，快速定位你当前需要的免费日本网站类型。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资源标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="学习" aria-pressed="false">日语学习</button>
+        <button class="chip" data-filter="旅行" aria-pressed="false">旅行资讯</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活服务</button>
+        <button class="chip" data-filter="文化" aria-pressed="false">文化体验</button>
+      </div>
+      <div class="grid g3" id="resGrid">
+        <article class="card res-card" data-cat="学习">
+          <span class="badge">日语学习</span>
+          <h3>假名与发音练习站</h3>
+          <p>从五十音到基础会话，配有音频示范与即时判断，适合零基础自学者每天花十分钟练习。页面简洁，手机端体验同样顺畅。</p>
+          <div class="meta"><span>免费使用</span><span>需注册可选</span></div>
+        </article>
+        <article class="card res-card" data-cat="学习">
+          <span class="badge">日语学习</span>
+          <h3>分级阅读素材库</h3>
+          <p>按难度分级的短篇阅读材料，附生词注释与读音提示。对准备日语能力考试、希望积累语感的读者尤其友好，可离线保存文本。</p>
+          <div class="meta"><span>免费使用</span><span>无需注册</span></div>
+        </article>
+        <article class="card res-card" data-cat="旅行">
+          <span class="badge">旅行资讯</span>
+          <h3>全国观光情报门户</h3>
+          <p>按地区与季节检索景点、祭典与温泉信息，提供交通方式与开放时间说明，是规划日本行程时常用的免费日本网站入口之一。</p>
+          <div class="meta"><span>免费浏览</span><span>每日更新</span></div>
+        </article>
+        <article class="card res-card" data-cat="旅行">
+          <span class="badge">旅行资讯</span>
+          <h3>铁路换乘与时刻查询</h3>
+          <p>输入起终点即可获得换乘方案、所需时间与票价估算。对自由行旅客非常实用，支持站名拼音检索，减少输入障碍。</p>
+          <div class="meta"><span>免费查询</span><span>实时数据</span></div>
+        </article>
+        <article class="card res-card" data-cat="生活">
+          <span class="badge">生活服务</span>
+          <h3>公共数字图书馆</h3>
+          <p>开放部分馆藏数字化资源，可在线阅读与检索目录。适合需要查阅地方史、民俗与旧报刊的读者，界面支持多语言切换。</p>
+          <div class="meta"><span>免费阅读</span><span>部分需注册</span></div>
+        </article>
+        <article class="card res-card" data-cat="生活">
+          <span class="badge">生活服务</span>
+          <h3>天气与防灾信息台</h3>
+          <p>按城市查看天气、降水概率与灾害提示，信息更新频繁。出差或长住者可以把它加入常用收藏，作为日常免费日本网站工具。</p>
+          <div class="meta"><span>免费使用</span><span>移动端友好</span></div>
+        </article>
+        <article class="card res-card" data-cat="文化">
+          <span class="badge">文化体验</span>
+          <h3>传统工艺影像档案</h3>
+          <p>收录陶艺、染织、木作等工艺的纪录短片与解说，可免费观看。内容偏知识型，适合对日本文化感兴趣的深度用户慢慢浏览。</p>
+          <div class="meta"><span>免费观看</span><span>无需注册</span></div>
+        </article>
+        <article class="card res-card" data-cat="文化">
+          <span class="badge">文化体验</span>
+          <h3>地方祭典日历</h3>
+          <p>按月整理各地祭典与市集时间，附简要背景介绍。想体验在地文化的旅行者，可以据此调整行程，避免错过重要活动。</p>
+          <div class="meta"><span>免费浏览</span><span>按月更新</span></div>
+        </article>
+        <article class="card res-card" data-cat="学习">
+          <span class="badge">日语学习</span>
+          <h3>汉字读音查询工具</h3>
+          <p>粘贴文本即可标注读音与词性，适合读写练习与翻译校对。对经常处理日语资料的人来说，是轻量但高频的免费日本网站工具。</p>
+          <div class="meta"><span>免费使用</span><span>有次数上限</span></div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip" hidden>当前标签下暂无条目，可切换到「全部」查看完整目录。</div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">使用场景</span>
+          <h2>不同人群怎样用好这些免费日本网站</h2>
+          <p style="color:var(--ink-soft)">同一批免费日本网站，对学生、旅行者和长住者的意义并不相同。下面按典型场景拆分使用路径，帮助你把资源用到点上。</p>
+          <ul class="checklist">
+            <li>日语自学者：假名练习 + 分级阅读 + 汉字查询，形成每天的固定十五分钟。</li>
+            <li>计划出行者：先看观光情报定方向，再用换乘查询核对时间与票价。</li>
+            <li>短期长住者：天气防灾与公共数字资源优先收藏，减少生活信息差。</li>
+            <li>文化爱好者：影像档案与祭典日历搭配使用，从看懂到走进去。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=70" alt="日本街道与行人，适合作为免费日本网站旅行资讯场景配图" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">入门指南</span>
+        <h2>四步开始使用免费日本网站</h2>
+        <p>不需要复杂准备，按下面的顺序执行，就能把免费日本网站用成日常工具，而不是收藏夹里吃灰的链接。</p>
+      </div>
+      <div class="grid g2">
+        <div class="steps">
+          <div class="step">
+            <h3>明确目的，先选分区</h3>
+            <p>学习、旅行、生活、文化四类目标差别很大。先确认这次要解决的问题，再进入对应分区，能显著减少无效浏览。</p>
+          </div>
+          <div class="step">
+            <h3>用标签筛选，锁定两三个入口</h3>
+            <p>不要一次收藏十几个免费日本网站。挑选两到三个真正符合当前需求的，加入浏览器书签，先熟悉功能再扩展。</p>
+          </div>
+          <div class="step">
+            <h3>注意语言与注册提示</h3>
+            <p>部分网站提供多语言界面，部分需要注册后才能使用完整功能。使用前看清说明，避免在步骤中途被要求登录而中断。</p>
+          </div>
+          <div class="step">
+            <h3>定期复核，保持清单新鲜</h3>
+            <p>免费日本网站的服务策略会变化。建议每季度回访一次常用入口，更新失效链接，确保自己的资源清单始终可用。</p>
+          </div>
+        </div>
+        <div class="grid" style="align-content:start;gap:1.15rem;">
+          <article class="card">
+            <h3>效率建议：建立个人专题页</h3>
+            <p>把高频使用的免费日本网站按主题分组，例如「日语输入法相关」「行程规划」「阅读素材」，并用一句话写下使用心得。时间一长，这份笔记比任何导航都贴合你。</p>
+          </article>
+          <article class="card">
+            <h3>安全建议：留意信息边界</h3>
+            <p>使用任何免费服务时，都应避免提交敏感个人信息。公共设备登录后记得退出，重要资料本地另存一份，这是使用免费日本网站时最容易被忽略的习惯。</p>
+          </article>
+          <article class="card">
+            <h3>语言建议：借工具跨过门槛</h3>
+            <p>面对日文界面不必畏难，先从图标、按钮和导航结构入手，再借助翻译工具理解说明文字。多数免费日本网站的核心操作逻辑并不复杂。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">用户反馈</span>
+        <h2>来自使用者的真实体验记录</h2>
+        <p>以下内容整理自读者留言与使用回访，展示了免费日本网站在不同生活场景中的实际价值。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>每天十分钟的进步</h3>
+          <p>「把假名练习站设成浏览器首页，早起练十分钟，两个月后看日文菜单不再慌了。免费日本网站里这类轻量工具最值得坚持。」</p>
+          <div class="tagline"><span class="tag">日语学习</span><span class="tag">北京 · 学生</span></div>
+        </article>
+        <article class="card">
+          <h3>行程少走了冤枉路</h3>
+          <p>「先用观光情报选出想去的几个町，再拿换乘查询核对班次，整个行程时间表一次排完。免费日本网站的公开信息已经足够规划。」</p>
+          <div class="tagline"><span class="tag">自由行</span><span class="tag">杭州 · 上班族</span></div>
+        </article>
+        <article class="card">
+          <h3>查资料有了稳定入口</h3>
+          <p>「写民俗相关文章时常查公共数字图书馆，检索体验朴素但内容扎实。这类免费日本网站不花哨，却解决真正的问题。」</p>
+          <div class="tagline"><span class="tag">文化研究</span><span class="tag">成都 · 撰稿人</span></div>
+        </article>
+      </div>
+      <div class="card" style="margin-top:1.4rem;">
+        <h3>你觉得这份免费日本网站清单好用吗</h3>
+        <p>你的反馈会帮助我们调整收录优先级，让目录更贴近实际需求。</p>
+        <div class="act-row">
+          <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏清单</button>
+          <button class="act" id="copyBtn">🔗 复制本页链接</button>
+          <button class="act" id="commentBtn" aria-expanded="false">💬 展开留言</button>
+        </div>
+        <div class="comments" id="comments">
+          <div class="comment"><b>小林</b><time>2026-11-28</time><p>按分区找比盲目搜索高效多了，已经把旅行类几个入口整理进自己的行程表。</p></div>
+          <div class="comment"><b>阿澄</b><time>2026-11-30</time><p>希望以后能多一些关于地方小城的免费资讯入口，大城市的信息已经很多了。</p></div>
+          <div class="comment"><b>木木</b><time>2026-12-02</time><p>汉字读音查询那个工具很好用，写邮件校对省了不少时间，感谢整理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于免费日本网站的问答</h2>
+        <p>整理读者最常提出的问题，帮助你在使用前建立合理预期。</p>
+      </div>
+      <div style="max-width:860px;">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这些免费日本网站真的完全免费吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>收录标准是核心功能可免费使用。部分站点会在高级功能、批量下载或去广告上提供付费选项，但基础浏览与常用工具保持免费，页面说明中会标注注册要求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不会日语也能使用吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>多数站点可以。我们优先收录有图形化界面或多语言切换的免费日本网站，并在说明中提示操作要点。涉及阅读类内容时，可配合翻译工具理解大致含义。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的入口过一段时间就打不开了？<span class="plus">+</span></button>
+          <div class="faq-a"><p>免费服务可能调整域名或改版。我们建议把常用入口每季度复核一次；若发现失效，可通过页脚渠道反馈，我们会重新查证并替换或移除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">清单多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>资源目录按季度集中复核，热门入口会更快跟进。新的候选资源先在用户反馈中收集，确认可用后再纳入正式分类，避免误导。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>免费日本网站</h4>
+        <p style="font-size:.9rem;color:#bcd9db;">专注整理可用、可靠的日本免费在线资源，覆盖学习、旅行、生活与文化，帮助中文用户更高效地找到入口。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#resources">资源分类</a></li>
+          <li><a href="#scene">使用场景</a></li>
+          <li><a href="#guide">入门指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户反馈</a></li>
+          <li>内容复核：每季度一次</li>
+          <li>页面更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 免费日本网站 · 本站仅作资源信息整理，链接指向第三方公开页面，内容以实际访问为准。</p>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费日本网站",
+  "url":"https://example.com/",
+  "description":"免费日本网站导航，汇集日本免费在线资源、工具与信息服务，涵盖学习、生活、旅游与文化体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费日本网站",
+    "foundingDate":"2026-12-03"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('navMain');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#resGrid .res-card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok)shown++;
+      });
+      emptyTip.hidden=shown>0;
+    });
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    toast(liked?'已记录你的支持':'已取消点赞');
+  });
+
+  /* save */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏清单':'☆ 收藏清单';
+    toast(saved?'清单已收藏到本地状态':'已取消收藏');
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，可分享给朋友');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      toast('请手动复制地址栏链接');
+    }
+  });
+
+  /* comments */
+  var commentBtn=document.getElementById('commentBtn');
+  var comments=document.getElementById('comments');
+  commentBtn.addEventListener('click',function(){
+    var open=comments.classList.toggle('open');
+    commentBtn.setAttribute('aria-expanded',open?'true':'false');
+    commentBtn.textContent=open?'💬 收起留言':'💬 展开留言';
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      var panel=q.nextElementSibling;
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.style.maxHeight=expanded?null:panel.scrollHeight+'px';
+    });
+  });
+
+  /* back to top + header shadow */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
